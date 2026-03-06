@@ -1,0 +1,5 @@
+{
+  "name": "LLM Jury",
+  "description": "An application that uses multiple multimodal LLMs to generate responses and judge each other's outputs to present the best result.",
+  "requestFramePermissions": []
+}
